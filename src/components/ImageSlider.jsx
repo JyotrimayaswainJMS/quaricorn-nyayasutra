@@ -43,18 +43,18 @@ const slides = [
 
 const copy = {
   en: {
-    heading: 'A closer look at our purpose',
+    carousel: 'Image carousel',
+    navigation: 'Choose an image',
     previous: 'Show previous image',
     next: 'Show next image',
     goTo: (number) => `Go to image ${number}`,
-    slide: (number, total) => `Image ${number} of ${total}`,
   },
   or: {
-    heading: 'ଆମ ଉଦ୍ଦେଶ୍ୟର ଏକ ଝଲକ',
+    carousel: 'ଛବି ସ୍ଲାଇଡର୍',
+    navigation: 'ଏକ ଛବି ବାଛନ୍ତୁ',
     previous: 'ପୂର୍ବ ଛବି ଦେଖନ୍ତୁ',
     next: 'ପରବର୍ତ୍ତୀ ଛବି ଦେଖନ୍ତୁ',
     goTo: (number) => `${number} ନମ୍ବର ଛବିକୁ ଯାଆନ୍ତୁ`,
-    slide: (number, total) => `${total} ମଧ୍ୟରୁ ${number} ନମ୍ବର ଛବି`,
   },
 };
 
@@ -100,18 +100,8 @@ export default function ImageSlider({ lang = 'en' }) {
   };
 
   return (
-    <section className="image-slider-section" aria-labelledby="image-slider-heading">
+    <section className="image-slider-section" aria-label={text.carousel}>
       <div className="shell">
-        <div className="image-slider-heading-row">
-          <div>
-            <span className="kicker">{activeSlide.label[language]}</span>
-            <h2 id="image-slider-heading">{text.heading}</h2>
-          </div>
-          <span className="image-slider-count" aria-live="polite">
-            {text.slide(activeIndex + 1, slides.length)}
-          </span>
-        </div>
-
         <div
           className="image-slider"
           onMouseEnter={() => {
@@ -169,7 +159,7 @@ export default function ImageSlider({ lang = 'en' }) {
           </div>
 
           <div className="image-slider-footer">
-            <div className="image-slider-dots" role="group" aria-label={text.heading}>
+            <div className="image-slider-dots" role="group" aria-label={text.navigation}>
               {slides.map((slide, index) => (
                 <button
                   key={slide.image}
