@@ -1,3 +1,4 @@
+import CardCarousel from './CardCarousel';
 import React, {useEffect} from 'react';
 import {ArrowRight, ArrowLeft, Clock, Landmark, UsersRound, Scale, Files, Monitor, ShoppingBag} from 'lucide-react';
 import {Link} from 'react-router-dom';
@@ -62,8 +63,8 @@ export default function Articles({lang, page}) {
           <div><Heading>{t.title}</Heading><p className="article-review">{t.sample}</p></div>
           {!page && <Link className="btn dark-btn" to={link('all')}>{t.all} <ArrowRight size={18}/></Link>}
         </div>
-        <div className="article-grid">
-          {(page ? articles : articles.slice(0,3)).map(item=>{
+        <CardCarousel lang={lang} title={t.title} className="article-grid">
+          {articles.map(item=>{
             const {category,title,summary}=item[lang];
             const CardTitle=page?'h2':'h3';
             return <article className="article-card" key={item.slug}>
@@ -76,7 +77,7 @@ export default function Articles({lang, page}) {
               </div>
             </article>;
           })}
-        </div>
+        </CardCarousel>
       </>}
       <p className="article-disclaimer">{t.disclaimer}</p>
     </div>

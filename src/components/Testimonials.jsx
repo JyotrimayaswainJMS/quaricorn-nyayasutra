@@ -1,3 +1,4 @@
+import CardCarousel from './CardCarousel';
 import React from 'react';
 import { Quote, UserRound } from 'lucide-react';
 import './Testimonials.css';
@@ -36,7 +37,7 @@ export default function Testimonials({ lang }) {
           <h2 id="testimonials-title">{t.title}</h2>
           <p>{t.note}</p>
         </div>
-        <div className="testimonial-grid">
+        <CardCarousel lang={lang} title={t.title} className="testimonial-grid" limit={2}>
           {t.cards.map((text, index) => (
             <article key={index}>
               <div className="testimonial-label">
@@ -50,7 +51,7 @@ export default function Testimonials({ lang }) {
               </div>
             </article>
           ))}
-        </div>
+        </CardCarousel>
       </div>
     </section>
   );
