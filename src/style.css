@@ -15,3 +15,9 @@
   .nav { gap:7px; }
   .nav a { white-space:normal; }
 }
+
+.advocate-contact { grid-column:1/-1; padding:clamp(20px,4vw,42px); overflow-wrap:anywhere; }
+.advocate-contact h3 { margin:12px 0 8px; }
+.two-col .advocate-contact { margin:24px 0; }
+
+.footer-grid .advocate-email { overflow-wrap:anywhere; }

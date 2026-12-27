@@ -14,7 +14,7 @@ const icons = {dashboard:LayoutDashboard,articles:Newspaper,cases:BriefcaseBusin
   reports:ChartPie,audit:History,settings:Settings};
 
 function profile(user) {
-  if (user.role===Role.PRINCIPAL_ADVOCATE) return 'Principal Advocate · Owner';
+  if (user.role===Role.PRINCIPAL_ADVOCATE) return 'Principal Advocate';
   return user.isAdmin ? 'Associate · Admin' : 'Associate';
 }
 
