@@ -1,0 +1,40 @@
+.articles { background: #f8f5ef; }
+.articles h1 { font-size: clamp(2rem,4vw,3.25rem); color: var(--navy); line-height: 1.24; }
+.articles-heading, .article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.articles-heading { margin-bottom: 30px; }
+.article-review { margin: 12px 0 0; border-left: 3px solid var(--gold); padding-left: 12px; color: var(--dark); }
+.article-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.article-card { display: flex; flex-direction: column; background: white; box-shadow: 0 10px 26px #0808400d; border: 1px solid var(--line); }
+.article-cover { display: block; width: 100%; color: var(--navy); }
+.article-card:nth-child(3n+2) .article-cover { color: var(--dark); }
+.article-card:nth-child(3n) .article-cover { color: #193554; }
+.article-copy { display: flex; flex-direction: column; flex: 1; padding: clamp(18px,2vw,28px); color: var(--muted); }
+.article-copy :is(h2,h3) { font-size: 1.36rem; line-height: 1.36; margin-bottom: 12px; color: var(--navy); }
+.article-meta { color: var(--dark); font-size: .9rem; font-weight: 700; gap: 6px; }
+.article-meta span, .article-link { display: inline-flex; align-items: center; gap: 8px; }
+.article-meta span { color: var(--muted); font-weight: 400; }
+.article-link { color: var(--dark); font-weight: 700; width: fit-content; margin-top: auto; }
+.article-link svg { color: var(--gold); }
+.article-link:hover { text-decoration: underline; }
+.article-disclaimer { color: var(--muted); font-size: .94rem; margin: 28px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.articles .article-detail { max-width: 740px; }
+.article-detail .article-meta { margin: 32px 0 10px; }
+.article-detail .article-cover { margin: 28px 0; }
+.article-body { font-size: 1.12rem; line-height: 1.85; }
+@media (max-width: 1024px) {
+  .article-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .article-grid { grid-template-columns: minmax(0,1fr); }
+}
+
+.articles h1, .article-copy h3 { font-family:'Playfair Display',serif; font-weight:500; }
+.article-copy > p:not(.article-meta), .article-body { margin-bottom:1.25rem; }
+.article-copy .article-meta { margin-bottom:1rem; }
+.article-copy h2 { margin-top:0; }
