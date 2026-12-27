@@ -1,127 +1,127 @@
 export const articles = [
   {
-    slug: 'equality', cover: 'court',
-    en: {
-      category: 'Constitutional Law', title: 'What makes a rule fair?',
-      summary: 'A library membership rule offers a starting point for thinking about equality.',
-      paragraphs: [
-        'Imagine a public library that accepts applications only on weekday mornings. The timetable is the same for everyone. Yet a student in class and a worker on an early shift both miss the chance to apply.',
-        'When reading about equality, separate the wording of a rule from its effect. Who can use the service? What purpose does the timetable serve? Would a Saturday session serve that purpose just as well?',
-        'The example raises a constitutional question without deciding it. A discussion of an actual policy would also need the text of the policy, the reasons behind it and the relevant legal context.',
+    slug:'free-legal-aid', cover:'court', source:'https://nalsa.gov.in/promoting-inclusive-legal-system/',
+    en:{
+      category:'Access to justice', title:'Who can get free legal aid in India?',
+      summary:'How to check eligibility and prepare for a first conversation with the legal services authority.',
+      paragraphs:[
+        'Income is only one route to free legal assistance. Section 12 of the Legal Services Authorities Act lists several categories. Women and children, members of Scheduled Castes or Scheduled Tribes and people in custody are among those covered. If you are applying on income grounds, check which limit applies to your case.',
+        'Contact the District Legal Services Authority at your district court or call the national legal aid helpline, 15100. Explain what has happened and whether you need advice, help with a document or representation in court.',
+        'Start with any approaching hearing or deadline. Bring the notice, relevant orders and a short list of dates if available. Ask what proof of eligibility you need and how to follow up on your application.',
       ],
     },
-    or: {
-      category: 'ସାମ୍ବିଧାନିକ ଆଇନ', title: 'କେଉଁ ନିୟମକୁ ନ୍ୟାୟସଙ୍ଗତ କହିବା?',
-      summary: 'ପାଠାଗାରର ସଦସ୍ୟତା ନିୟମ ମାଧ୍ୟମରେ ସମାନତା ବିଷୟରେ ଚିନ୍ତା କରିବା।',
-      paragraphs: [
-        'ଧରନ୍ତୁ ଏକ ସାର୍ବଜନୀନ ପାଠାଗାର କେବଳ ସୋମବାରରୁ ଶୁକ୍ରବାର ସକାଳେ ଆବେଦନ ଗ୍ରହଣ କରେ। ସମୟ ସମସ୍ତଙ୍କ ପାଇଁ ସମାନ। ତଥାପି ସେହି ସମୟରେ ପାଠ ପଢ଼ୁଥିବା ଛାତ୍ର ଓ କାମ କରୁଥିବା ଶ୍ରମିକ ଆବେଦନ କରିପାରନ୍ତି ନାହିଁ।',
-        'ନିୟମର ଭାଷା ଓ ତାହାର ପ୍ରଭାବକୁ ଅଲଗା କରି ଦେଖନ୍ତୁ। କିଏ ସେବା ପାଉଛନ୍ତି? ଏହି ସମୟ ରଖିବାର ଉଦ୍ଦେଶ୍ୟ କ’ଣ? ଶନିବାର ମଧ୍ୟ ସୁଯୋଗ ଦେଲେ ସେହି ଉଦ୍ଦେଶ୍ୟ ପୂରଣ ହେବ କି?',
-        'ଏହି ଉଦାହରଣ ଏକ ସାମ୍ବିଧାନିକ ପ୍ରଶ୍ନ ଉଠାଏ। ବାସ୍ତବ ନୀତିର ମୂଲ୍ୟାୟନ ପାଇଁ ତାହାର ମୂଳପାଠ, କାରଣ ଓ ଆଇନଗତ ପୃଷ୍ଠଭୂମି ଜାଣିବା ଦରକାର।',
-      ],
-    },
-  },
-  {
-    slug: 'family-routines', cover: 'family',
-    en: {
-      category: 'Family Law', title: 'A child’s week in two homes',
-      summary: 'How an ordinary school calendar can reveal questions for a family discussion.',
-      paragraphs: [
-        'A plan that divides the week evenly can look simple until a music lesson moves to Thursday. Suddenly the instrument is in one home and the child is in the other.',
-        'Sketch a week from the child’s perspective. Include travel, homework, rest and time with friends. Mark the points where adults need to share information or arrange transport.',
-        'Now add a school holiday. Which parts of the routine still work? This exercise gives families concrete questions to discuss, without assuming that one arrangement suits every child.',
-      ],
-    },
-    or: {
-      category: 'ପାରିବାରିକ ଆଇନ', title: 'ଦୁଇଟି ଘରେ ଶିଶୁର ସପ୍ତାହ',
-      summary: 'ସ୍କୁଲର ସମୟସୂଚୀରୁ ପାରିବାରିକ ଆଲୋଚନା ପାଇଁ କିଛି ପ୍ରଶ୍ନ।',
-      paragraphs: [
-        'ସପ୍ତାହକୁ ସମାନ ଭାବରେ ବାଣ୍ଟିବା ସହଜ ଲାଗେ। ହେଲେ ସଙ୍ଗୀତ ଶିକ୍ଷା ଗୁରୁବାରକୁ ବଦଳିଗଲେ ବାଦ୍ୟଯନ୍ତ୍ର ଗୋଟିଏ ଘରେ ଓ ଶିଶୁ ଅନ୍ୟ ଘରେ ଥାଇପାରେ।',
-        'ଶିଶୁର ଦୃଷ୍ଟିକୋଣରୁ ସପ୍ତାହର ଏକ ସୂଚୀ କରନ୍ତୁ। ଯାତାୟାତ, ପାଠପଢ଼ା, ବିଶ୍ରାମ ଓ ସାଙ୍ଗମାନଙ୍କ ସହ ସମୟକୁ ଏଥିରେ ରଖନ୍ତୁ। କେଉଁଠି ବଡ଼ମାନଙ୍କ ମଧ୍ୟରେ ସମନ୍ୱୟ ଦରକାର ଦେଖନ୍ତୁ।',
-        'ଏବେ ସ୍କୁଲ ଛୁଟିକୁ ଯୋଡ଼ନ୍ତୁ। ସୂଚୀର କେଉଁ ଅଂଶ ବଦଳିବ? ପ୍ରତ୍ୟେକ ଶିଶୁର ଆବଶ୍ୟକତା ଅନୁସାରେ ଏଭଳି ପ୍ରଶ୍ନ ଆଲୋଚନା କରାଯାଇପାରେ।',
+    or:{
+      category:'ନ୍ୟାୟ ପାଇବାର ଅଧିକାର', title:'କିଏ ମାଗଣା ଆଇନ ସହାୟତା ପାଇପାରିବେ?',
+      summary:'ଯୋଗ୍ୟତା ଓ ଜିଲ୍ଲା ଆଇନ ସେବା ପ୍ରାଧିକରଣ ସହ ପ୍ରଥମ ଆଲୋଚନା ପାଇଁ ପ୍ରସ୍ତୁତି।',
+      paragraphs:[
+        'ମାଗଣା ଆଇନ ସହାୟତା ପାଇଁ ଆୟ ଏକମାତ୍ର ମାନଦଣ୍ଡ ନୁହେଁ। ଆଇନ ସେବା ପ୍ରାଧିକରଣ ଅଧିନିୟମର ଧାରା ୧୨ ଅନୁସାରେ ମହିଳା, ଶିଶୁ, ଅନୁସୂଚିତ ଜାତି ଓ ଜନଜାତିର ସଦସ୍ୟ ଏବଂ ହାଜତରେ ଥିବା ବ୍ୟକ୍ତିଙ୍କ ସମେତ ବିଭିନ୍ନ ବର୍ଗ ଏଥିରେ ଅନ୍ତର୍ଭୁକ୍ତ। ଆୟ ଆଧାରରେ ଆବେଦନ କଲେ ପ୍ରଯୁଜ୍ୟ ଆୟସୀମା ଜାଣନ୍ତୁ।',
+        'ଜିଲ୍ଲା ଅଦାଲତରେ ଥିବା ଜିଲ୍ଲା ଆଇନ ସେବା ପ୍ରାଧିକରଣକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ କିମ୍ବା 15100 କୁ ଫୋନ୍ କରନ୍ତୁ। ପରାମର୍ଶ, କାଗଜପତ୍ର ପ୍ରସ୍ତୁତି କିମ୍ବା ଅଦାଲତରେ ଓକିଲଙ୍କ ସହାୟତା ଆବଶ୍ୟକ କି ଜଣାନ୍ତୁ।',
+        'ଶୁଣାଣି କିମ୍ବା ଶେଷ ତାରିଖ ପାଖେଇ ଆସୁଥିଲେ ପ୍ରଥମେ କୁହନ୍ତୁ। ଥିଲେ ନୋଟିସ୍ ଓ ଆଦେଶ ନେଇଯାଆନ୍ତୁ। ଯୋଗ୍ୟତାର କେଉଁ ପ୍ରମାଣ ଦରକାର ଓ ଆବେଦନର ସ୍ଥିତି କିପରି ଜାଣିବେ ପଚାରନ୍ତୁ।',
       ],
     },
   },
   {
-    slug: 'reading-reports', cover: 'scales',
-    en: {
-      category: 'Criminal Law', title: 'Reading a crime report carefully',
-      summary: 'Three questions to ask when a headline describes an allegation.',
-      paragraphs: [
-        'A headline says a bicycle was stolen. The story says the owner found an empty rack and a neighbour saw someone leaving the street. How much of the headline can those observations explain?',
-        'Start with three questions. Who made each statement? What did that person observe directly? Does the story describe an allegation, an investigation or a court finding?',
-        'Try rewriting the headline using only the observations. “Owner reports bicycle missing” leaves open what happened and who was involved. The difference is small in words but important in meaning.',
+    slug:'online-payment-fraud', cover:'screen', source:'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674', action:'https://cybercrime.gov.in/',
+    en:{
+      category:'Cybercrime', title:'Money lost to online fraud? Report it promptly',
+      summary:'Where to report a suspicious transfer and which transaction details to keep.',
+      paragraphs:[
+        'If a caller posing as a bank employee persuades you to transfer money, end the call. Contact your bank through its official app or published number and report the transaction. Call 1930 for help reporting financial cyber fraud. Do not wait to collect every screenshot.',
+        'Use the National Cyber Crime Reporting Portal to lodge your complaint. Record the payment time, amount, transaction reference and recipient details. Save the original messages, payment receipt and any phone numbers involved.',
+        'Keep the bank complaint number and cybercrime acknowledgement separately. Reporting quickly can help authorities try to stop funds moving further, but recovery is not guaranteed. Never disclose a PIN or one-time password to someone promising a refund.',
       ],
     },
-    or: {
-      category: 'ଫୌଜଦାରୀ ଆଇନ', title: 'ଅପରାଧ ଖବର କିପରି ପଢ଼ିବା?',
-      summary: 'ଅଭିଯୋଗ ସମ୍ପର୍କିତ ଶିରୋନାମା ପଢ଼ିବାବେଳେ ତିନୋଟି ପ୍ରଶ୍ନ।',
-      paragraphs: [
-        'ଶିରୋନାମାରେ ଲେଖାଅଛି ଯେ ସାଇକେଲ ଚୋରି ହୋଇଛି। ଖବରରେ ମାଲିକ ଖାଲି ଷ୍ଟାଣ୍ଡ ଦେଖିଥିବା ଓ ପଡ଼ୋଶୀ ଜଣେ ବ୍ୟକ୍ତିଙ୍କୁ ରାସ୍ତାରୁ ଯାଉଥିବା ଦେଖିଥିବା କଥା ଅଛି। ଏଥିରୁ କେତେ କଥା ଜଣାପଡ଼ୁଛି?',
-        'ତିନୋଟି ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ। କେଉଁ କଥା କିଏ କହିଛନ୍ତି? ସେ ନିଜେ କ’ଣ ଦେଖିଛନ୍ତି? ଖବରଟି ଅଭିଯୋଗ, ତଦନ୍ତ କିମ୍ବା ଅଦାଲତଙ୍କ ନିଷ୍କର୍ଷ ବିଷୟରେ କି?',
-        '“ସାଇକେଲ ନିଖୋଜ ଥିବା ଜଣାଇଲେ ମାଲିକ” ଲେଖିଲେ କ’ଣ ଘଟିଲା ଓ କିଏ ସମ୍ପୃକ୍ତ ତାହା ଖୋଲା ରହେ। ଶବ୍ଦରେ ଅଳ୍ପ ପରିବର୍ତ୍ତନ ଅର୍ଥରେ ବଡ଼ ଫରକ ଆଣେ।',
-      ],
-    },
-  },
-  {
-    slug: 'civil-timeline', cover: 'papers',
-    en: {
-      category: 'Civil Law', title: 'One agreement, two timelines',
-      summary: 'A delayed repair illustrates how dates and expectations can diverge.',
-      paragraphs: [
-        'A homeowner expected a repair by Friday. The contractor says Friday was the day materials would arrive. Both remember hearing the same date.',
-        'Make two columns: what the messages say and what each person understood. An estimate dated Monday, a Wednesday phone call and a Friday delivery note belong in different rows.',
-        'Which row mentions completion? If none does, the timeline has identified the unanswered question. It has yet to establish what either person agreed to do.',
-      ],
-    },
-    or: {
-      category: 'ଦେୱାନୀ ଆଇନ', title: 'ଗୋଟିଏ ଚୁକ୍ତି, ଦୁଇଟି ସମୟସୂଚୀ',
-      summary: 'ମରାମତିରେ ବିଳମ୍ବ ଓ ତାରିଖକୁ ନେଇ ଭିନ୍ନ ଆଶାର ଏକ ଉଦାହରଣ।',
-      paragraphs: [
-        'ଘର ମାଲିକ ଶୁକ୍ରବାର ସୁଦ୍ଧା କାମ ସରିବ ବୋଲି ଭାବିଥିଲେ। ଠିକାଦାରଙ୍କ ଅନୁସାରେ ସେଦିନ ସାମଗ୍ରୀ ପହଞ୍ଚିବାର ଥିଲା। ଉଭୟଙ୍କର ସେହି ଏକା ତାରିଖ ମନେ ଅଛି।',
-        'ବାର୍ତ୍ତାରେ କ’ଣ ଲେଖା ଅଛି ଓ ପ୍ରତ୍ୟେକ ବ୍ୟକ୍ତି କ’ଣ ବୁଝିଲେ ଅଲଗା କରି ଲେଖନ୍ତୁ। ସୋମବାରର ଖର୍ଚ୍ଚ ଆକଳନ, ବୁଧବାରର ଫୋନ୍ ଓ ଶୁକ୍ରବାରର ରସିଦକୁ କ୍ରମରେ ରଖନ୍ତୁ।',
-        'କେଉଁଠି କାମ ସରିବା କଥା ଲେଖା ଅଛି? କେଉଁଠି ନଥିଲେ ପ୍ରଶ୍ନଟି ଅମୀମାଂସିତ ରହେ। କିଏ କ’ଣ କରିବାକୁ ରାଜି ହୋଇଥିଲେ ତାହା ଏଥିରୁ ସ୍ପଷ୍ଟ ହୁଏ ନାହିଁ।',
+    or:{
+      category:'ସାଇବର ଅପରାଧ', title:'ଅନଲାଇନ୍ ଠକେଇରେ ଟଙ୍କା ହରାଇଛନ୍ତି କି?',
+      summary:'ତୁରନ୍ତ କେଉଁଠି ଅଭିଯୋଗ କରିବେ ଓ କେଉଁ ତଥ୍ୟ ରଖିବେ ଜାଣନ୍ତୁ।',
+      paragraphs:[
+        'ବ୍ୟାଙ୍କ କର୍ମଚାରୀ ପରିଚୟ ଦେଇ କେହି ଟଙ୍କା ପଠାଇବାକୁ କହି ଠକିଥିଲେ ଫୋନ୍ କାଟନ୍ତୁ। ବ୍ୟାଙ୍କର ନିଜସ୍ୱ ଆପ୍ କିମ୍ବା ଅଧିକୃତ ନମ୍ବରରେ ତୁରନ୍ତ ଜଣାନ୍ତୁ। ଅଭିଯୋଗ ପାଇଁ 1930 କୁ ଫୋନ୍ କରନ୍ତୁ। ସବୁ ସ୍କ୍ରିନ୍‌ସଟ୍ ସଂଗ୍ରହ କରିବା ଯାଏ ଅପେକ୍ଷା କରନ୍ତୁନି।',
+        'ଜାତୀୟ ସାଇବର ଅପରାଧ ରିପୋର୍ଟିଂ ପୋର୍ଟାଲରେ ଅଭିଯୋଗ କରନ୍ତୁ। ସମୟ, ଟଙ୍କା ପରିମାଣ, କାରବାର ନମ୍ବର ଓ ପ୍ରାପକଙ୍କ ତଥ୍ୟ ଲେଖନ୍ତୁ। ମୂଳ ବାର୍ତ୍ତା, ରସିଦ ଓ ଫୋନ୍ ନମ୍ବର ରଖନ୍ତୁ।',
+        'ବ୍ୟାଙ୍କ ଓ ସାଇବର ଅଭିଯୋଗର ନମ୍ବର ଅଲଗା ରଖନ୍ତୁ। ଶୀଘ୍ର ଜଣାଇଲେ ଟଙ୍କା ସ୍ଥାନାନ୍ତର ରୋକିବାରେ ସହାୟତା ମିଳିପାରେ। ଟଙ୍କା ଫେରିବାର ଗ୍ୟାରେଣ୍ଟି ନାହିଁ। ଟଙ୍କା ଫେରାଇବାକୁ କହୁଥିବା କାହାକୁ ପିନ୍ ବା ଓଟିପି ଦିଅନ୍ତୁନି।',
       ],
     },
   },
   {
-    slug: 'screenshot-context', cover: 'screen',
-    en: {
-      category: 'Cyber Law', title: 'What a screenshot leaves out',
-      summary: 'Explore the difference between a single message and a whole conversation.',
-      paragraphs: [
-        'A screenshot shows the reply “Yes, go ahead.” Was the sender agreeing to share a photograph or simply confirming a meeting time? The previous message could change the reading entirely.',
-        'Imagine two versions of the conversation. In one, the question is about posting publicly. In the other, it is about sending a draft to one person. The same reply now suggests different audiences.',
-        'This example shows why context matters in discussions about digital consent. A cropped image alone leaves the original question, audience and purpose uncertain.',
+    slug:'consumer-complaint', cover:'bag', source:'https://www.consumerhelpline.gov.in/public/contact',
+    en:{
+      category:'Consumer rights', title:'How to write a clear consumer complaint',
+      summary:'Turn a faulty purchase, missed delivery or delayed refund into a documented complaint.',
+      paragraphs:[
+        'Begin with the order number, purchase date, amount and seller. Describe the specific difference between what was promised and what arrived. For a failed repair, include the service dates and what still goes wrong.',
+        'Ask for a specific outcome. For example, “The replacement delivered on 12 June also fails to charge. I am requesting a refund of ₹2,400.” Attach copies of the invoice, product listing, photos and replies. Keep the originals.',
+        'If the seller does not resolve the problem, contact the National Consumer Helpline on 1915 or use its website. Save the grievance number. A helpline grievance is separate from filing a case before a consumer commission. Seek advice promptly if a filing deadline may be approaching.',
       ],
     },
-    or: {
-      category: 'ସାଇବର ଆଇନ', title: 'ସ୍କ୍ରିନ୍‌ସଟ୍‌ରେ କ’ଣ ରହିଯାଏ?',
-      summary: 'ଗୋଟିଏ ବାର୍ତ୍ତା ଓ ସମ୍ପୂର୍ଣ୍ଣ କଥାବାର୍ତ୍ତା ମଧ୍ୟରେ ଥିବା ପାର୍ଥକ୍ୟ।',
-      paragraphs: [
-        'ଏକ ସ୍କ୍ରିନ୍‌ସଟ୍‌ରେ ଉତ୍ତର ଅଛି “ହଁ, କରନ୍ତୁ।” ଏହା ଫଟୋ ପଠାଇବାକୁ ସମ୍ମତି ନା ଭେଟିବା ସମୟର ନିଶ୍ଚିତକରଣ? ପୂର୍ବ ବାର୍ତ୍ତା ଅର୍ଥ ବଦଳାଇପାରେ।',
-        'ଗୋଟିଏ କଥାବାର୍ତ୍ତାରେ ପ୍ରଶ୍ନଟି ସର୍ବସାଧାରଣଙ୍କ ପାଇଁ ପ୍ରକାଶ କରିବା ବିଷୟରେ। ଅନ୍ୟଟିରେ ଜଣେ ବ୍ୟକ୍ତିଙ୍କୁ ଚିଠା ପଠାଇବା ବିଷୟରେ। ଏକା ଉତ୍ତରର ପରିସର ଏବେ ଭିନ୍ନ।',
-        'ଡିଜିଟାଲ୍ ସମ୍ମତି ଆଲୋଚନାରେ ପ୍ରସଙ୍ଗର ଗୁରୁତ୍ୱ ଏଥିରୁ ବୁଝିହୁଏ। ଛବିର ଛୋଟ ଅଂଶରୁ ମୂଳ ପ୍ରଶ୍ନ, ଉଦ୍ଦେଶ୍ୟ ଓ କାହା ପାଇଁ ତାହା ଥିଲା ଜଣାପଡ଼େ ନାହିଁ।',
+    or:{
+      category:'ଉପଭୋକ୍ତା ଅଧିକାର', title:'ଉପଭୋକ୍ତା ଅଭିଯୋଗ କିପରି ଲେଖିବେ?',
+      summary:'ତ୍ରୁଟିପୂର୍ଣ୍ଣ ଜିନିଷ, ବିଳମ୍ବିତ ଡେଲିଭରି ବା ଟଙ୍କା ଫେରସ୍ତ ସମସ୍ୟା ପାଇଁ ଅଭିଯୋଗ ପ୍ରସ୍ତୁତି।',
+      paragraphs:[
+        'ଅର୍ଡର ନମ୍ବର, କିଣିବା ତାରିଖ, ମୂଲ୍ୟ ଓ ବିକ୍ରେତାଙ୍କ ନାମ ଲେଖନ୍ତୁ। ଯାହା ଦେବାକୁ କୁହାଯାଇଥିଲା ଓ ଯାହା ପାଇଲେ ତାହାର ପାର୍ଥକ୍ୟ ସ୍ପଷ୍ଟ କରନ୍ତୁ। ମରାମତି ପରେ ମଧ୍ୟ ସମସ୍ୟା ରହିଥିଲେ ତାରିଖ ସହ ଲେଖନ୍ତୁ।',
+        'କେଉଁ ସମାଧାନ ଚାହୁଁଛନ୍ତି ଜଣାନ୍ତୁ। ଯଥା, “୧୨ ଜୁନ୍‌ରେ ବଦଳ କରି ଦିଆଯାଇଥିବା ଯନ୍ତ୍ରଟି ମଧ୍ୟ ଚାର୍ଜ ହେଉନାହିଁ। ମୋର ୨,୪୦୦ ଟଙ୍କା ଫେରାଇ ଦିଅନ୍ତୁ।” ବିଲ୍, ବିଜ୍ଞାପନ, ଫଟୋ ଓ ଉତ୍ତରର ନକଲ ଦିଅନ୍ତୁ। ମୂଳ ପ୍ରତି ରଖନ୍ତୁ।',
+        'ସମାଧାନ ନ ହେଲେ ଜାତୀୟ ଉପଭୋକ୍ତା ହେଲ୍ପଲାଇନ୍ 1915 କୁ ଫୋନ୍ କରନ୍ତୁ ବା ୱେବସାଇଟ୍ ବ୍ୟବହାର କରନ୍ତୁ। ଅଭିଯୋଗ ନମ୍ବର ରଖନ୍ତୁ। ଉପଭୋକ୍ତା ଆୟୋଗରେ ମାମଲା ଦାଖଲ ପ୍ରକ୍ରିୟା ଅଲଗା। ସମୟସୀମା ପାଖେଇ ଆସୁଥିଲେ ଶୀଘ୍ର ପରାମର୍ଶ ନିଅନ୍ତୁ।',
       ],
     },
   },
   {
-    slug: 'product-promises', cover: 'bag',
-    en: {
-      category: 'Consumer Protection', title: 'From product promise to receipt',
-      summary: 'Compare a shop display, a product label and a receipt for the same purchase.',
-      paragraphs: [
-        'A shop sign advertises a two-year service plan. The box mentions one year of cover. At checkout the receipt lists only a model number. Are all three describing the same thing?',
-        'Look for the name of the plan, the model it covers and who offers the service. A display might describe an optional purchase while the box describes what comes with the product.',
-        'Try putting the differences into one question: “Which service plan was included in the price of this model?” A precise question makes it easier to see what information is still missing.',
+    slug:'lok-adalat', cover:'scales', source:'https://nalsa.gov.in/lok-adalats/',
+    en:{
+      category:'Dispute resolution', title:'Before you agree to a Lok Adalat settlement',
+      summary:'What voluntary settlement means and which details to check before signing.',
+      paragraphs:[
+        'An ordinary Lok Adalat helps parties reach an agreement, including in suitable disputes that have yet to go to court. The members facilitate discussion. They cannot force you to accept a compromise.',
+        'For an instalment agreement, check the total amount, each due date, the payment method and what happens if a payment is missed. Ask whether the agreement settles every claim or only part of the dispute.',
+        'Read the final wording in a language you understand. A Lok Adalat award based on settlement has the effect of a civil court decree, binds the parties and carries no ordinary appeal. Ask for clarification before signing. Permanent Lok Adalats for public utility services have different powers.',
       ],
     },
-    or: {
-      category: 'ଉପଭୋକ୍ତା ସୁରକ୍ଷା', title: 'ବିଜ୍ଞାପନରୁ କ୍ରୟ ରସିଦ ପର୍ଯ୍ୟନ୍ତ',
-      summary: 'ଗୋଟିଏ ସାମଗ୍ରୀର ବିଜ୍ଞାପନ, ଲେବଲ୍ ଓ ରସିଦର ତୁଳନା।',
-      paragraphs: [
-        'ଦୋକାନର ବିଜ୍ଞାପନରେ ଦୁଇ ବର୍ଷର ସେବା ଯୋଜନା ଅଛି। ବାକ୍ସରେ ଏକ ବର୍ଷ ଲେଖା ଅଛି। ରସିଦରେ କେବଳ ମଡେଲ୍ ନମ୍ବର ଅଛି। ତିନୋଟି ଯାକ ଏକା କଥା କହୁଛନ୍ତି କି?',
-        'ଯୋଜନାର ନାମ, କେଉଁ ମଡେଲ୍ ପାଇଁ ଏହା ଉଦ୍ଦିଷ୍ଟ ଓ କିଏ ସେବା ଦେଉଛନ୍ତି ଦେଖନ୍ତୁ। ବିଜ୍ଞାପନଟି ଅତିରିକ୍ତ କ୍ରୟ ବିଷୟରେ ଓ ବାକ୍ସର ଲେଖା ସାମଗ୍ରୀ ସହ ମିଳୁଥିବା ସେବା ବିଷୟରେ ହୋଇପାରେ।',
-        'ପାର୍ଥକ୍ୟକୁ ଗୋଟିଏ ପ୍ରଶ୍ନରେ ରଖନ୍ତୁ। “ଏହି ମଡେଲ୍‌ର ଦାମରେ କେଉଁ ସେବା ଯୋଜନା ସାମିଲ ଥିଲା?” ସ୍ପଷ୍ଟ ପ୍ରଶ୍ନରୁ କେଉଁ ତଥ୍ୟ ଅଭାବ ଅଛି ବୁଝିହୁଏ।',
+    or:{
+      category:'ବିବାଦ ସମାଧାନ', title:'ଲୋକ ଅଦାଲତରେ ଆପୋସ ପୂର୍ବରୁ କ’ଣ ଦେଖିବେ?',
+      summary:'ସ୍ୱଇଚ୍ଛାରେ ରାଜି ହେବା ଓ ଦସ୍ତଖତ ପୂର୍ବରୁ ସର୍ତ୍ତ ବୁଝିବା କାହିଁକି ଜରୁରୀ।',
+      paragraphs:[
+        'ସାଧାରଣ ଲୋକ ଅଦାଲତରେ ଉଭୟ ପକ୍ଷଙ୍କୁ ଆପୋସ ସମାଧାନ ପାଇଁ ସାହାଯ୍ୟ କରାଯାଏ। ଉପଯୁକ୍ତ ବିବାଦରେ ମାମଲା ଦାଖଲ ପୂର୍ବରୁ ମଧ୍ୟ ଏହା ସମ୍ଭବ। ଆପୋସ ପାଇଁ ଆପଣଙ୍କୁ ବାଧ୍ୟ କରାଯାଇପାରିବ ନାହିଁ।',
+        'କିସ୍ତିରେ ଟଙ୍କା ଦେବାର ସର୍ତ୍ତ ଥିଲେ ମୋଟ ରାଶି, ପ୍ରତ୍ୟେକ ତାରିଖ, ଦେୟ ପଦ୍ଧତି ଓ କିସ୍ତି ନ ଦେଲେ କ’ଣ ହେବ ଦେଖନ୍ତୁ। ସବୁ ଦାବିର ସମାଧାନ ହେଉଛି କି ନାହିଁ ପଚାରନ୍ତୁ।',
+        'ନିଜେ ବୁଝୁଥିବା ଭାଷାରେ ସର୍ତ୍ତ ପଢ଼ନ୍ତୁ। ଆପୋସ ଆଧାରିତ ନିଷ୍ପତ୍ତି ଦେୱାନୀ ଅଦାଲତର ଡିକ୍ରି ଭଳି ଉଭୟ ପକ୍ଷ ପାଇଁ ବାଧ୍ୟତାମୂଳକ। ଏହା ବିରୋଧରେ ସାଧାରଣ ଅପିଲ ନାହିଁ। ଜନଉପଯୋଗୀ ସେବା ପାଇଁ ସ୍ଥାୟୀ ଲୋକ ଅଦାଲତର କ୍ଷମତା ଅଲଗା।',
+      ],
+    },
+  },
+  {
+    slug:'ecourts-case-status', cover:'papers', source:'https://services.ecourts.gov.in/ecourtindia_v6/',
+    en:{
+      category:'Court procedure', title:'How to check your case on eCourts',
+      summary:'Find a case with or without a CNR and check what happened at the last hearing.',
+      paragraphs:[
+        'Look for the CNR on your case papers. This reference contains 16 letters and digits in total. Enter it in the CNR search on eCourts Services, leaving out spaces and hyphens.',
+        'Without a CNR, open Case Status and select the relevant court location. Try the case number and year, party name or advocate name. Compare the court, parties and filing year before relying on a result, especially if several people share a name.',
+        'Check the case history and latest available order. A listed date alone may not explain what you must file or whether you must attend. If the listing conflicts with a notice or order, confirm with your advocate or the court registry promptly.',
+      ],
+    },
+    or:{
+      category:'ଅଦାଲତ ପ୍ରକ୍ରିୟା', title:'ଇ-କୋର୍ଟସ୍‌ରେ ମାମଲାର ସ୍ଥିତି କିପରି ଦେଖିବେ?',
+      summary:'CNR ଥିଲେ କିମ୍ବା ନ ଥିଲେ ମାମଲା ଖୋଜିବା ଓ ଗତ ଶୁଣାଣିର ତଥ୍ୟ ଦେଖିବାର ଉପାୟ।',
+      paragraphs:[
+        'ମାମଲାର କାଗଜପତ୍ରରେ CNR ଖୋଜନ୍ତୁ। ଏଥିରେ ମୋଟ ୧୬ଟି ଅକ୍ଷର ଓ ଅଙ୍କ ଥାଏ। ଇ-କୋର୍ଟସ୍ ସେବାର CNR ସନ୍ଧାନରେ ଖାଲି ସ୍ଥାନ ଓ ହାଇଫେନ୍ ଛାଡ଼ି ଏହା ଲେଖନ୍ତୁ।',
+        'CNR ନ ଥିଲେ Case Status ଖୋଲି ସମ୍ପୃକ୍ତ ଅଦାଲତ ବାଛନ୍ତୁ। ମାମଲା ନମ୍ବର ଓ ବର୍ଷ, ପକ୍ଷଙ୍କ ନାମ ବା ଓକିଲଙ୍କ ନାମରେ ଖୋଜନ୍ତୁ। ଏକା ନାମ ଥିଲେ ଅଦାଲତ, ପକ୍ଷ ଓ ଦାଖଲ ବର୍ଷ ମିଳାନ୍ତୁ।',
+        'ମାମଲାର ଇତିହାସ ଓ ଉପଲବ୍ଧ ସଦ୍ୟତମ ଆଦେଶ ପଢ଼ନ୍ତୁ। କେବଳ ତାରିଖରୁ କ’ଣ ଦାଖଲ କରିବେ ବା ନିଜେ ହାଜର ହେବେ କି ନାହିଁ ଜଣାପଡ଼ି ନ ପାରେ। ତଥ୍ୟ ମେଳ ନ ଖାଇଲେ ଓକିଲ ବା ଅଦାଲତ କାର୍ଯ୍ୟାଳୟରୁ ନିଶ୍ଚିତ କରନ୍ତୁ।',
+      ],
+    },
+  },
+  {
+    slug:'rti-request', cover:'court', source:'https://rtionline.gov.in/',
+    en:{
+      category:'Right to information', title:'How to ask for records under RTI',
+      summary:'Choose the right public authority and turn a broad question into a specific request.',
+      paragraphs:[
+        'First identify the office that holds the record. The central RTI Online portal accepts requests for participating central public authorities. For an Odisha government department, check the department’s state RTI procedure. The central portal warns that state requests will be returned without a fee refund.',
+        'Instead of asking “Why is my application delayed?”, identify the application number and date. Ask for copies of the recorded action taken, the relevant file entries and any order issued on the application up to a specific date.',
+        'Keep your request, registration number and payment receipt together. Compare the reply with each item requested. If records are missing, check the first appeal procedure and applicable deadline. A request for records and a complaint seeking action serve different purposes.',
+      ],
+    },
+    or:{
+      category:'ସୂଚନା ଅଧିକାର', title:'ସୂଚନା ଅଧିକାର ଆଇନରେ ଦଲିଲ କିପରି ମାଗିବେ?',
+      summary:'ଠିକ୍ କାର୍ଯ୍ୟାଳୟ ବାଛି ନିର୍ଦ୍ଦିଷ୍ଟ ତଥ୍ୟ ମାଗିବାର ଉପାୟ।',
+      paragraphs:[
+        'କେଉଁ କାର୍ଯ୍ୟାଳୟରେ ଦଲିଲ ଅଛି ପ୍ରଥମେ ଜାଣନ୍ତୁ। କେନ୍ଦ୍ରର RTI Online ପୋର୍ଟାଲ ତାଲିକାଭୁକ୍ତ କେନ୍ଦ୍ରୀୟ କର୍ତ୍ତୃପକ୍ଷଙ୍କ ପାଇଁ। ଓଡ଼ିଶା ସରକାରଙ୍କ ବିଭାଗ ପାଇଁ ରାଜ୍ୟର ପ୍ରକ୍ରିୟା ଦେଖନ୍ତୁ। କେନ୍ଦ୍ର ପୋର୍ଟାଲରେ ରାଜ୍ୟର ଆବେଦନ କଲେ ଫିସ୍ ଫେରସ୍ତ ନ ଦେଇ ଆବେଦନ ଫେରାଇ ଦିଆଯାଏ।',
+        '“ମୋ ଆବେଦନରେ ବିଳମ୍ବ କାହିଁକି?” ବୋଲି ପଚାରିବା ବଦଳରେ ଆବେଦନ ନମ୍ବର ଓ ତାରିଖ ଲେଖନ୍ତୁ। ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ସୁଦ୍ଧା ହୋଇଥିବା କାର୍ଯ୍ୟାନୁଷ୍ଠାନର ବିବରଣୀ, ଫାଇଲ୍ ଟିପ୍ପଣୀ ଓ ଆଦେଶର ନକଲ ମାଗନ୍ତୁ।',
+        'ଆବେଦନ, ପଞ୍ଜୀକରଣ ନମ୍ବର ଓ ରସିଦ ଏକାଠି ରଖନ୍ତୁ। ମାଗିଥିବା ପ୍ରତ୍ୟେକ ତଥ୍ୟ ସହ ଉତ୍ତର ମିଳାନ୍ତୁ। ତଥ୍ୟ ମିଳି ନ ଥିଲେ ପ୍ରଥମ ଅପିଲର ପ୍ରକ୍ରିୟା ଓ ସମୟସୀମା ଦେଖନ୍ତୁ। ସୂଚନା ମାଗିବା ଓ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ପାଇଁ ଅଭିଯୋଗ କରିବା ଭିନ୍ନ ପ୍ରକ୍ରିୟା।',
       ],
     },
   },

@@ -1,3 +1,4 @@
+import ArticleShare from './ArticleShare';
 import CardCarousel from './CardCarousel';
 import React, {useEffect} from 'react';
 import {ArrowRight, ArrowLeft, Clock, Landmark, UsersRound, Scale, Files, Monitor, ShoppingBag} from 'lucide-react';
@@ -8,13 +9,13 @@ import './Articles.css';
 const labels = {
   en: {
     title: 'Articles & Blogs', all: 'View All Articles', read: 'Read Article',
-    sample: 'Sample content awaiting client review', time: '1 min read',
-    disclaimer: 'For educational purposes only. These fictional examples provide general legal information. For advice about your circumstances, consult a qualified legal professional.',
+    source:'Official source', time: '1 min read',
+    disclaimer: 'For educational purposes only. For advice about your circumstances, consult a qualified legal professional.',
   },
   or: {
     title: 'ପ୍ରବନ୍ଧ ଓ ବ୍ଲଗ୍', all: 'ସମସ୍ତ ପ୍ରବନ୍ଧ ଦେଖନ୍ତୁ', read: 'ପ୍ରବନ୍ଧ ପଢ଼ନ୍ତୁ',
-    sample: 'ନମୁନା ଲେଖା ମକ୍କିଲଙ୍କ ସମୀକ୍ଷା ଅପେକ୍ଷାରେ ଅଛି', time: 'ପଢ଼ିବା ସମୟ ୧ ମିନିଟ୍',
-    disclaimer: 'କେବଳ ଶିକ୍ଷା ଉଦ୍ଦେଶ୍ୟରେ। ଏହି କାଳ୍ପନିକ ଉଦାହରଣଗୁଡ଼ିକ ସାଧାରଣ ଆଇନଗତ ସୂଚନା ଦିଏ। ନିଜ ପରିସ୍ଥିତି ସମ୍ପର୍କରେ ପରାମର୍ଶ ପାଇଁ ଜଣେ ଯୋଗ୍ୟ ଅଧିବକ୍ତାଙ୍କ ସହ ଆଲୋଚନା କରନ୍ତୁ।',
+    source:'ସରକାରୀ ସୂତ୍ର', time: 'ପଢ଼ିବା ସମୟ ୧ ମିନିଟ୍',
+    disclaimer: 'କେବଳ ଶିକ୍ଷା ଉଦ୍ଦେଶ୍ୟରେ। ନିଜ ପରିସ୍ଥିତି ସମ୍ପର୍କରେ ପରାମର୍ଶ ପାଇଁ ଜଣେ ଯୋଗ୍ୟ ଅଧିବକ୍ତାଙ୍କ ସହ ଆଲୋଚନା କରନ୍ତୁ।',
   },
 };
 
@@ -54,13 +55,16 @@ export default function Articles({lang, page}) {
         <article>
           <p className="article-meta">{story.category} <span><Clock size={15}/>{t.time}</span></p>
           <h1>{story.title}</h1>
-          <p className="article-review">{t.sample}</p>
+          <ArticleShare key={lang+page} lang={lang} title={story.title} path={link(page)}/>
           <Cover name={entry.cover}/>
           {story.paragraphs.map(text=><p className="article-body" key={text}>{text}</p>)}
+          <p className="article-review">{t.source} · <a href={entry.source} target="_blank" rel="noopener noreferrer">{new URL(entry.source).hostname}</a>
+            {entry.action && <> · <a href={entry.action} target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a></>}
+          </p>
         </article>
       </> : <>
         <div className="articles-heading">
-          <div><Heading>{t.title}</Heading><p className="article-review">{t.sample}</p></div>
+          <div><Heading>{t.title}</Heading></div>
           {!page && <Link className="btn dark-btn" to={link('all')}>{t.all} <ArrowRight size={18}/></Link>}
         </div>
         <CardCarousel lang={lang} title={t.title} className="article-grid">
@@ -74,6 +78,7 @@ export default function Articles({lang, page}) {
                 <CardTitle>{title}</CardTitle>
                 <p>{summary}</p>
                 <Link to={link(item.slug)} className="article-link" aria-label={t.read+' — '+title}>{t.read}<ArrowRight size={17}/></Link>
+                <ArticleShare key={lang} lang={lang} title={title} path={link(item.slug)}/>
               </div>
             </article>;
           })}

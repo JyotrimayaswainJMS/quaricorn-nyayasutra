@@ -31,3 +31,11 @@
 .article-copy > p:not(.article-meta), .article-body { margin-bottom:1.25rem; }
 .article-copy .article-meta { margin-bottom:1rem; }
 .article-copy h2 { margin-top:0; }
+
+.article-review a { text-decoration:underline; overflow-wrap:anywhere; }
+.article-share { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:18px; border-top:1px solid var(--line); padding-top:10px; align-items:center; font-size:13px; color:var(--dark); }
+.article-share :is(a,button) { display:inline-flex; align-items:center; min-height:38px; gap:6px; font-weight:600; }
+.article-share :is(a,button):hover { text-decoration:underline; }
+.article-share a:first-child { color:#126642; }
+.article-share input { width:100%; padding:8px; border:1px solid var(--dark); }
+.article-share span:empty { display:none; }

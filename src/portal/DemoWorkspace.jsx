@@ -1,5 +1,5 @@
 import React,{useState} from 'react';
-import {demoArticles} from './demoArticles';
+import {articles} from '../articles';
 import {Role} from '../core/access';
 
 const upcoming=records=>records.filter(m=>m.hearing).sort((a,b)=>a.hearing.start.localeCompare(b.hearing.start));
@@ -17,7 +17,7 @@ export function Overview({state}) {
   const stats=[
     ['cases','Active cases',active(state.records).length],
     ['hearings','Upcoming hearings',schedule.length],
-    ['articles','Sample articles',demoArticles.length],
+    ['articles','Published articles',articles.length],
     ['approvals','Pending reviews',reviews(state).length],
   ];
   return <>
@@ -57,7 +57,7 @@ function Matters({state,calendar}) {
 
 function reviews(state) {
   return [
-    ...(enabled(state,'articles')?demoArticles.slice(0,2).map(a=>({title:a.en.title,detail:'Article draft · Editorial review'})):[]),
+    ...(enabled(state,'articles')?articles.slice(0,2).map(a=>({title:a.en.title,detail:'Published article'})):[]),
     ...(enabled(state,'cases')?active(state.records).filter(m=>m.pendingReview).map(m=>({title:m.task,detail:m.id+' · '+assigned(state.users,m)})):[]),
   ];
 }
